@@ -59,7 +59,7 @@ if st.button("Evaluar Riesgo de la Operación"):
     st.metric(label="Score de Probabilidad de Fraude", value=f"{probabilidad_riesgo * 100:.2f}%")
     
     # Aplicamos la lógica del Umbral de Decisión (Fijado al 50%)
-    if probabilidad_riesgo >= 0.50:
+    if probabilidad_riesgo >= 0.70:
         st.error(
             "🚨 ALERTA DE SEGURIDAD: Operación BLOQUEADA automáticamente. "
             "El monto solicitado supera el comportamiento estadístico de transacciones legítimas."
